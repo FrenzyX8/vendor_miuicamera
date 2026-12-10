@@ -1,6 +1,6 @@
 # Leica Universal 5.0 (Beta 8.3) for Redmi Note 8 (ginkgo)
 
-Unified device + vendor repository for Xiaomi Leica Camera 5.0 (`Beta 8.3`), adapted for Redmi Note 8 (`ginkgo`) on ArrowOS 13.1 / AOSP Android 13.
+Vendor repository for Xiaomi Leica Camera 5.0 (`Beta 8.3`), adapted for Redmi Note 8 (`ginkgo`) on ArrowOS 13.1 / AOSP Android 13.
 
 ## Integration
 
